@@ -1,0 +1,49 @@
+{
+  "format": "mitcad-library",
+  "version": 1,
+  "id": "wing-nuts",
+  "name": "Wing nuts",
+  "description": "Wing nuts with rounded wings, dimensions after DIN 315",
+  "library_version": "1.0.0",
+  "license": "Apache-2.0",
+  "authors": [
+    "zrudomino"
+  ],
+  "homepage": "https://github.com/zrudomino/mitcad-wing-nuts",
+  "sources": [
+    "Böllhoff, product data sheet DIN 315 (M5 to M12): https://eshop-hu.boellhoff.com/out/media/pdf/DIN_315_Messing___en.pdf",
+    "Blohm, data sheet B0603 (M4 to M20, main dimensions): https://www.blohm-gmbh.de/",
+    "fasteners.eu, table DIN 315 (all sizes and radii): https://www.fasteners.eu/standards/din/315-D/"
+  ],
+  "units": "mm",
+  "categories": [
+    {
+      "id": "General fasteners/Nuts",
+      "name": "General fasteners/Nuts"
+    }
+  ],
+  "components": [
+    {
+      "id": "din315",
+      "path": "General fasteners/Nuts/din315.mitcad",
+      "category": "General fasteners/Nuts",
+      "name": "Wing nut DIN 315",
+      "standard": "DIN 315",
+      "description": "Wing nut with rounded wings, dimensions after DIN 315, M4 to M24, thread 7H. Limits chooses the middle, the upper or the lower limits of the dimensions. The standard itself was not read; the README names the sources.",
+      "keywords": [
+        "wing nut",
+        "butterfly nut",
+        "Flügelmutter"
+      ],
+      "preview": "previews/din315.png",
+      "license": "Apache-2.0",
+      "mounts": [
+        {
+          "joint": "rigid",
+          "kind": "hole",
+          "name": "seat"
+        }
+      ]
+    }
+  ]
+}

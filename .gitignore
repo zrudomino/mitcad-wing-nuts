@@ -1,0 +1,6 @@
+# Mitcad: caches, per-user state and temporary files of interrupted saves.
+.mitcad/cache/
+.mitcad/local/
+.*.tmp
+# Mitcad: the point data of survey scans beside their designs.
+*.points/
