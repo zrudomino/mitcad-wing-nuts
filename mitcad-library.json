@@ -4,7 +4,7 @@
   "id": "wing-nuts",
   "name": "Wing nuts",
   "description": "Wing nuts with rounded wings, dimensions after DIN 315",
-  "library_version": "1.0.2",
+  "library_version": "1.0.3",
   "license": "Apache-2.0",
   "authors": [
     "zrudomino"

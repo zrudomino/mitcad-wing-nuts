@@ -1535,7 +1535,7 @@
     {
       "uid": "F3.b0",
       "name": "Wing nut DIN 315",
-      "appearance": "steel_satin"
+      "material": "steel"
     },
     {
       "uid": "F39.b0",
