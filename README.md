@@ -20,13 +20,9 @@ Tested with MitCad 0.99.0. The parts list counts nuts with different `Limits` in
 
 ## Where the dimensions come from
 
-The standard itself was not read, and this library does not claim that the nut conforms to it. The dimensions come from published data sheets and tables for DIN 315:
+The standard itself was not read, and this library does not claim that the nut conforms to it. The source of the dimensions and radii is the table for DIN 315 at [fasteners.eu](https://www.fasteners.eu/standards/din/315-D/).
 
-- [Böllhoff, product data sheet](https://eshop-hu.boellhoff.com/out/media/pdf/DIN_315_Messing___en.pdf): M5 to M12, minimum and maximum
-- [Blohm, data sheet B0603](https://www.blohm-gmbh.de/): M4 to M20, the main dimensions
-- [fasteners.eu](https://www.fasteners.eu/standards/din/315-D/): all sizes, minimum and maximum, and the radii
-
-Where they give the same dimension, they agree. The minimum values of M4, M16, M20 and M24, all values of M24 and the radii come from fasteners.eu alone. The table at [fasten.it](https://www.fasten.it/en/norms/norm/din_315) was used for comparison; its height of M12 differs and was not used.
+Data sheets of Böllhoff (M5 to M12) and Blohm (M4 to M20, main dimensions) and the table at fasten.it were used only for comparison. The height of M12 differs at fasten.it. No values were taken from them.
 
 The thread's minor diameter is calculated from the basic profile of the ISO metric thread. The tolerance 7H follows DIN's published list of changes for the 2016 edition.
 
