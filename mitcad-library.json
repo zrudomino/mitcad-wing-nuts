@@ -4,7 +4,7 @@
   "id": "wing-nuts",
   "name": "Wing nuts",
   "description": "Wing nuts with rounded wings, dimensions after DIN 315",
-  "library_version": "1.0.0",
+  "library_version": "1.0.1",
   "license": "Apache-2.0",
   "authors": [
     "zrudomino"
@@ -18,22 +18,23 @@
   "units": "mm",
   "categories": [
     {
-      "id": "General fasteners/Nuts",
+      "id": "nuts",
       "name": "General fasteners/Nuts"
     }
   ],
   "components": [
     {
       "id": "din315",
-      "path": "General fasteners/Nuts/din315.mitcad",
-      "category": "General fasteners/Nuts",
+      "path": "nuts/din315.mitcad",
+      "category": "nuts",
       "name": "Wing nut DIN 315",
       "standard": "DIN 315",
       "description": "Wing nut with rounded wings, dimensions after DIN 315, M4 to M24, thread 7H. Limits chooses the middle, the upper or the lower limits of the dimensions. The standard itself was not read; the README names the sources.",
       "keywords": [
         "wing nut",
         "butterfly nut",
-        "Flügelmutter"
+        "flügelmutter",
+        "DIN315"
       ],
       "preview": "previews/din315.png",
       "license": "Apache-2.0",
